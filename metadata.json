@@ -1,0 +1,6 @@
+{
+  "name": "Pitch Challenge: Pitch Ball",
+  "description": "Sing correct notes and scales to control the Pitch Ball, navigate through musical gates and obstacles, collect stars, and train vocal pitch accuracy.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
